@@ -1,3 +1,11 @@
+Surendrasingh8093
+www.linkedin.com/in/surendra-singh-75b38630b
+YOUR_PORTFOLIO_URL
+surendras11884@gmail.com
+https://apnazoomfrontend.onrender.com/
+https://zerodha-clone-2i5t.onrender.com/
+YOUR_WEATHER_REPOSITORY_URL
+
 # Hi 👋, I'm Surendra Singh
 
 ### 💻 Computer Science Engineer | Full-Stack Developer
