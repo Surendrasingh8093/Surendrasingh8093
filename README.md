@@ -1,9 +1,9 @@
 Surendrasingh8093
 www.linkedin.com/in/surendra-singh-75b38630b
 YOUR_PORTFOLIO_URL
-surendras11884@gmail.com
+https://surendra-portfolio-mu.vercel.app
+LIVE_VIDEO_CALLS_REPOSITORY_URL
 https://apnavideocalls.onrender.com/
-https://zerodha-clone-2i5t.onrender.com/
 YOUR_WEATHER_REPOSITORY_URL
 
 # Hi 👋, I'm Surendra Singh
